@@ -1,4 +1,4 @@
-// problem-9: find the largest smallest value 
+// problem-9: find the largest  value 
 
 // let arr=[45,85,5,6,78,12,56,7500];
 
