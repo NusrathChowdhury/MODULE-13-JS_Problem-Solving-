@@ -1,4 +1,4 @@
-// problem-9: find the  smallest value 
+// problem-10: find the  smallest value 
 
 function smallestnumb(arr) {
     let smallest = arr[0];
@@ -12,4 +12,4 @@ function smallestnumb(arr) {
     return smallest;
 
 }
-console.log(smallestnumb([250, 750, 150, 26, 89]))
+console.log(smallestnumb([250, 750, 150, 26, 89,1]))
